@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 84" width="100%" height="84" role="img" aria-label="Dhinesh Kumar footer banner">
+  <defs>
+    <linearGradient id="fGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="84" rx="16" fill="#070B19" stroke="rgba(148,163,184,0.16)" stroke-width="1" />
+  <rect x="0" y="0" width="1000" height="3" rx="1.5" fill="url(#fGrad)" opacity="0.8">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="4.5s" repeatCount="indefinite" />
+  </rect>
+  <text x="500" y="39" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#E2E8F0">
+    Dhinesh Kumar  |  Java Developer  |  AI Engineer &amp; Architect  |  DevOps Engineer
+  </text>
+  <text x="500" y="61" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#94A3B8">
+    dhinesh-kumar.vercel.app  •  Open to engineering collaborations &amp; opportunities
+  </text>
+</svg>
